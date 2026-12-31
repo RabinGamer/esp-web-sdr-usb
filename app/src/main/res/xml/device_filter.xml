@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Silicon Labs CP210x: CP2102/CP2103/CP2104/CP2109 (0xea60), CP2105 (0xea70), CP2108 (0xea71). -->
+    <usb-device vendor-id="4292" product-id="60000" />
+    <usb-device vendor-id="4292" product-id="60016" />
+    <usb-device vendor-id="4292" product-id="60017" />
+
+    <!-- WCH CH340/CH341: CH340 (0x7523), CH341A (0x5523). -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="6790" product-id="21795" />
+
+    <!-- FTDI: FT232R (0x6001), FT2232H (0x6010), FT4232H (0x6011), FT232H (0x6014), FT231X/FT230X/FT234XD (0x6015). -->
+    <usb-device vendor-id="1027" product-id="24577" />
+    <usb-device vendor-id="1027" product-id="24592" />
+    <usb-device vendor-id="1027" product-id="24593" />
+    <usb-device vendor-id="1027" product-id="24596" />
+    <usb-device vendor-id="1027" product-id="24597" />
+</resources>
