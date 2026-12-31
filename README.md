@@ -48,7 +48,13 @@ CP2102 / CH340 / FTDI USB-UART adapter ──► ESP32 (2,000,000 baud, 8N1)
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 
 The GitHub Actions workflow in `.github/workflows/build.yml` builds the same debug APK on every push
-and uploads it as the `app-debug.apk` artifact.
+and uploads it as the `app-debug.apk` artifact. Pushing a version tag such as `v1.0.0` also publishes
+a GitHub Release with the APK attached:
+
+```bash
+git tag -a v1.0.0 -m "ESP-WebSDR USB 1.0.0"
+git push origin v1.0.0
+```
 
 ## Usage
 
